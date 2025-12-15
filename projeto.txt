@@ -1,1 +1,3 @@
 "meu primeiro arquivo no Git" 
+
+Este é o arquivo que estou utilizando para estudar Git. 
